@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import '../widgets/app_scaffold.dart';
+import 'package:go_router/go_router.dart';
 
 class SignUpScreen extends StatelessWidget {
   const SignUpScreen({super.key});
@@ -133,6 +134,7 @@ class SignUpScreen extends StatelessWidget {
                         child: ElevatedButton(
                           onPressed: () {
                             // TODO: Implement sign up functionality
+                            context.go('/home');
                           },
                           style: ElevatedButton.styleFrom(
                             backgroundColor: Colors.blue.withValues(alpha: 0.8),
@@ -234,6 +236,7 @@ class SignUpScreen extends StatelessWidget {
                           TextButton(
                             onPressed: () {
                               // TODO: Navigate to sign in screen
+                              context.go('/signIn');
                             },
                             child: Text(
                               'Sign In',

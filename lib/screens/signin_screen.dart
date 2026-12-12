@@ -1,5 +1,7 @@
+import 'package:anime_verse/screens/home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
+import 'package:go_router/go_router.dart';
 import '../widgets/app_scaffold.dart';
 
 class SignInScreen extends StatelessWidget {
@@ -150,7 +152,11 @@ class SignInScreen extends StatelessWidget {
                         child: ElevatedButton(
                           onPressed: () {
                             // TODO: Implement sign in functionality
+                            // Navigator.of(context).pushReplacement(
+                            //   MaterialPageRoute(builder: (context) => const HomeScreen()),
+                            context.go('/home');
                           },
+
                           style: ElevatedButton.styleFrom(
                             backgroundColor: Colors.blue.withValues(alpha: 0.8),
                             foregroundColor: Colors.white,
@@ -251,6 +257,7 @@ class SignInScreen extends StatelessWidget {
                           TextButton(
                             onPressed: () {
                               // TODO: Navigate to sign up screen
+                              context.go('/signUp');
                             },
                             child: Text(
                               'Sign Up',

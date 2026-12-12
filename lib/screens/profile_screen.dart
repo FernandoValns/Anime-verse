@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 import '../widgets/app_scaffold.dart';
 import '../widgets/profile_button.dart';
@@ -180,6 +181,7 @@ class ProfileScreen extends StatelessWidget {
               child: ElevatedButton.icon(
                 onPressed: () {
                   // Static dummy function
+                  context.go('/sign-in');
                 },
                 icon: Icon(
                   Icons.logout,
